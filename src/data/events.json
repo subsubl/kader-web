@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-11-28T11:56:49.894Z",
+  "lastSyncedAt": "2026-12-15T23:22:03.373Z",
   "events": [
     {
       "ra_id": 485105,
@@ -450,6 +450,21 @@
         "House",
         "Garage"
       ]
+    },
+    {
+      "ra_id": 2609557,
+      "title": "MAŠA all night long",
+      "date": "2026-12-18T22:00:00.000Z",
+      "start_time": "2026-12-18T22:00:00.000Z",
+      "end_time": "2026-12-19T05:00:00.000Z",
+      "cost": null,
+      "flyer_url": "https://images.ra.co/7fa22ab7a13050d02023f99d3c1c58ea09b2cc17.jpg",
+      "ra_url": "https://ra.co/events/2609557",
+      "lineup": "<artist id=\"97923\">maša (SI)</artist>",
+      "artists": [
+        "maša (SI)"
+      ],
+      "genres": []
     },
     {
       "ra_id": 2595388,
